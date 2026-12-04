@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-oslo
+===========
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-oslo.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-oslo.svg)
 
 <!-- Change things from this point on -->
-
-oslo
-=======
 
 #### Table of Contents
 
